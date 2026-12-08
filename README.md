@@ -17,7 +17,7 @@
 [Мой любимый фильм](https://clck.ru/3XWoLt) 👈 (ссылка ведет на страницу фильма)
 
 ### 📸 Скриншот проекта
-![Превью FilmFlow]<img width="1920" height="1080" alt="46a0058a5ecc0ad3" src="https://github.com/user-attachments/assets/ab0a3caa-9261-4376-9554-9d9b38b9fd6f" />
+<img width="1920" height="1080" alt="46a0058a5ecc0ad3" src="https://github.com/user-attachments/assets/ab0a3caa-9261-4376-9554-9d9b38b9fd6f" />
 
 
 ### 🛠 Структура и технологии
